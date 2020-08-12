@@ -1,9 +1,10 @@
+### Ink.Printer
 ```javascript
 let printer = new Ink.Printer(options)
 ```
 `options` - an object containing configuration properties:
-*  `font` - font to use for printed text ([TextFont](https://github.com/Rafostar/gjs-ink/wiki/Constants#textfont))
-*  `color` - color to use for printed text ([TextColor](https://github.com/Rafostar/gjs-ink/wiki/Constants#textcolor))
+*  `font` - font to use for printed text ([Ink.TextFont](https://github.com/Rafostar/gjs-ink/wiki/Constants#textfont))
+*  `color` - color to use for printed text ([Ink.TextColor](https://github.com/Rafostar/gjs-ink/wiki/Constants#textcolor))
 
 All of the above properties can be changed at runtime.
 
