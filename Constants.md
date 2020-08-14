@@ -1,6 +1,6 @@
 ### Ink.Font
 Type of font displayed in terminal.<br>
-Intended for use as value for `printer.font` property.
+Intended for use as value for `printer.font` property. Multiple can be combined by placing them in an array.
 ```javascript
 Ink.Font.VARIOUS   // auto selected based on provided text
 Ink.Font.REGULAR
