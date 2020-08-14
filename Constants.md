@@ -1,51 +1,47 @@
-### Ink.TextFont
+### Ink.Font
 Type of font displayed in terminal.<br>
-Intended for use as value for `font` key.
+Intended for use as value for `printer.font` property.
 ```javascript
-Ink.TextFont.VARIOUS   // auto selected based on provided text
-Ink.TextFont.REGULAR
-Ink.TextFont.BOLD
-Ink.TextFont.DIM
-Ink.TextFont.ITALIC
-Ink.TextFont.UNDERLINE
-Ink.TextFont.BLINK     // blinking text on regular interval
-Ink.TextFont.REVERSE   // swap background and foreground colors
-Ink.TextFont.HIDDEN
-Ink.TextFont.STRIKEOUT
+Ink.Font.VARIOUS   // auto selected based on provided text
+Ink.Font.REGULAR
+Ink.Font.BOLD
+Ink.Font.DIM
+Ink.Font.ITALIC
+Ink.Font.UNDERLINE
+Ink.Font.BLINK     // blinking text on regular interval
+Ink.Font.REVERSE   // swap background and foreground colors
+Ink.Font.HIDDEN
+Ink.Font.STRIKEOUT
 ```
 
 ### Ink.TextColor
 Color of text displayed in terminal.<br>
-Intended for use as value for `color` key.
+Intended for use as value for `printer.color` or `printer.background` property.
 ```javascript
-Ink.TextColor.VARIOUS  // auto selected based on provided text
-Ink.TextColor.DEFAULT  // use default terminal color
-Ink.TextColor.WHITE
-Ink.TextColor.BLACK
-Ink.TextColor.RED
-Ink.TextColor.GREEN
-Ink.TextColor.YELLOW
-Ink.TextColor.BLUE
-Ink.TextColor.MAGENTA
-Ink.TextColor.CYAN
-Ink.TextColor.BROWN
-Ink.TextColor.PINK
-Ink.TextColor.ORANGE
-Ink.TextColor.SALMON
-Ink.TextColor.LIGHT_GRAY
-Ink.TextColor.DARK_GRAY
-Ink.TextColor.LIGHT_RED
-Ink.TextColor.LIGHT_GREEN
-Ink.TextColor.LIGHT_YELLOW
-Ink.TextColor.LIGHT_BLUE
-Ink.TextColor.LIGHT_MAGENTA
-Ink.TextColor.LIGHT_CYAN
-Ink.TextColor.LIGHT_BROWN
-Ink.TextColor.LIGHT_PINK
-Ink.TextColor.LIGHT_ORANGE
-Ink.TextColor.LIGHT_SALMON
+Ink.Color.VARIOUS  // auto selected based on provided text
+Ink.Color.DEFAULT  // use default terminal color
+Ink.Color.WHITE
+Ink.Color.BLACK
+Ink.Color.RED
+Ink.Color.GREEN
+Ink.Color.YELLOW
+Ink.Color.BLUE
+Ink.Color.MAGENTA
+Ink.Color.CYAN
+Ink.Color.BROWN
+Ink.Color.PINK
+Ink.Color.ORANGE
+Ink.Color.SALMON
+Ink.Color.LIGHT_GRAY
+Ink.Color.DARK_GRAY
+Ink.Color.LIGHT_RED
+Ink.Color.LIGHT_GREEN
+Ink.Color.LIGHT_YELLOW
+Ink.Color.LIGHT_BLUE
+Ink.Color.LIGHT_MAGENTA
+Ink.Color.LIGHT_CYAN
+Ink.Color.LIGHT_BROWN
+Ink.Color.LIGHT_PINK
+Ink.Color.LIGHT_ORANGE
+Ink.Color.LIGHT_SALMON
 ```
-
-### Ink.BackgroundColor
-Color of background displayed in terminal.<br>
-Intended for use as value for `background` key. The available color names are the same as in `Ink.TextColor`. Check [Ink.TextColor](https://github.com/Rafostar/gjs-ink/wiki/Constants#inktextcolor) for reference.
