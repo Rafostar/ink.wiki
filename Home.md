@@ -5,8 +5,7 @@
     * [Functions](https://github.com/Rafostar/gjs-ink/wiki/Classes#functions)
 * [[Functions]]
   * [colorFrom256](https://github.com/Rafostar/gjs-ink/wiki/Functions#inkcolorfrom256)
-  * [bgColorFrom256](https://github.com/Rafostar/gjs-ink/wiki/Functions#inkbgcolorfrom256)
+  * [colorFromRGB](https://github.com/Rafostar/gjs-ink/wiki/Functions#inkcolorfromrgb)
 * [[Constants]]
-  * [Ink.TextFont](https://github.com/Rafostar/gjs-ink/wiki/Constants#inktextfont)
-  * [Ink.TextColor](https://github.com/Rafostar/gjs-ink/wiki/Constants#inktextcolor)
-  * [Ink.BackgroundColor](https://github.com/Rafostar/gjs-ink/wiki/Constants#inkbackgroundcolor)
+  * [Ink.Font](https://github.com/Rafostar/gjs-ink/wiki/Constants#inkfont)
+  * [Ink.Color](https://github.com/Rafostar/gjs-ink/wiki/Constants#inkcolor)
