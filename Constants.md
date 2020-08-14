@@ -15,7 +15,7 @@ Ink.Font.STRIKEOUT
 ```
 
 ### Ink.Color
-Color of text displayed in terminal.<br>
+Color used for printing in terminal.<br>
 Intended for use as value for `printer.color` or `printer.background` property.
 ```javascript
 Ink.Color.VARIOUS  // auto selected based on provided text
