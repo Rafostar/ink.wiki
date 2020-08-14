@@ -14,7 +14,7 @@ Ink.Font.HIDDEN
 Ink.Font.STRIKEOUT
 ```
 
-### Ink.TextColor
+### Ink.Color
 Color of text displayed in terminal.<br>
 Intended for use as value for `printer.color` or `printer.background` property.
 ```javascript
