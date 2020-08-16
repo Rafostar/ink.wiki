@@ -1,13 +1,18 @@
-## Ink Script Manual
-### Configuration
-* [[Classes]]
-  * [Ink.Printer](https://github.com/Rafostar/gjs-ink/wiki/Classes#inkprinter)
-    * [Functions](https://github.com/Rafostar/gjs-ink/wiki/Classes#functions)
-* [[Functions]]
-  * [Ink.colorFrom256](https://github.com/Rafostar/gjs-ink/wiki/Functions#inkcolorfrom256)
-  * [Ink.colorFromRGB](https://github.com/Rafostar/gjs-ink/wiki/Functions#inkcolorfromrgb)
-  * [Ink.colorFromHex](https://github.com/Rafostar/gjs-ink/wiki/Functions#inkcolorfromhex)
-  * [Ink.colorFromText](https://github.com/Rafostar/gjs-ink/wiki/Functions#inkcolorfromtext)
-* [[Constants]]
-  * [Ink.Font](https://github.com/Rafostar/gjs-ink/wiki/Constants#inkfont)
-  * [Ink.Color](https://github.com/Rafostar/gjs-ink/wiki/Constants#inkcolor)
+## Ink Module Manual
+### Ink
+* [[Ink Classes]]
+  * [Ink.Printer](https://github.com/Rafostar/gjs-ink/wiki/Ink-Classes#inkprinter)
+    * [Functions](https://github.com/Rafostar/gjs-ink/wiki/Ink-Classes#functions)
+* [[Ink Functions]]
+  * [Ink.colorFrom256](https://github.com/Rafostar/gjs-ink/wiki/Ink-Functions#inkcolorfrom256)
+  * [Ink.colorFromRGB](https://github.com/Rafostar/gjs-ink/wiki/Ink-Functions#inkcolorfromrgb)
+  * [Ink.colorFromHex](https://github.com/Rafostar/gjs-ink/wiki/Ink-Functions#inkcolorfromhex)
+  * [Ink.colorFromText](https://github.com/Rafostar/gjs-ink/wiki/Ink-Functions#inkcolorfromtext)
+* [[Ink Constants]]
+  * [Ink.Font](https://github.com/Rafostar/gjs-ink/wiki/Ink-Constants#inkfont)
+  * [Ink.Color](https://github.com/Rafostar/gjs-ink/wiki/Ink-Constants#inkcolor)
+* [[Ink Variables]]
+  * [maxTransparency](https://github.com/Rafostar/gjs-ink/wiki/Ink-Variables#maxtransparency)
+### Photo
+* [[Photo Classes]]
+  * [Photo.Scanner](https://github.com/Rafostar/gjs-ink/wiki/Photo-Classes#photoscanner)
