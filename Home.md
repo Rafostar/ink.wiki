@@ -16,3 +16,4 @@
 ### Photo
 * [[Photo Classes]]
   * [Photo.Scanner](https://github.com/Rafostar/gjs-ink/wiki/Photo-Classes#photoscanner)
+    * [Functions](https://github.com/Rafostar/gjs-ink/wiki/Photo-Classes#functions)
