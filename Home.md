@@ -12,7 +12,7 @@
   * [Ink.Font](https://github.com/Rafostar/gjs-ink/wiki/Ink-Constants#inkfont)
   * [Ink.Color](https://github.com/Rafostar/gjs-ink/wiki/Ink-Constants#inkcolor)
 * [[Ink Variables]]
-  * [maxTransparency](https://github.com/Rafostar/gjs-ink/wiki/Ink-Variables#maxtransparency)
+  * [Ink.maxTransparency](https://github.com/Rafostar/gjs-ink/wiki/Ink-Variables#inkmaxtransparency)
 ### Photo
 * [[Photo Classes]]
   * [Photo.Scanner](https://github.com/Rafostar/gjs-ink/wiki/Photo-Classes#photoscanner)
