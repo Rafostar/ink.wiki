@@ -35,3 +35,11 @@ Ink.colorFromText(string)
 Returns a string color code with a color value. Takes a single string as input (any text) and returns a single color from 256 color palette depending on calculated string value.
 
 Meant for use as a value for `printer.color` or `printer.background` property.
+
+### Ink.fontFromText
+```javascript
+Ink.fontFromText(string)
+```
+Takes a single string as input (any text) and returns a single font from `Ink.Font` fonts depending on calculated string value.
+
+Meant for use as a value for `printer.font` property.
