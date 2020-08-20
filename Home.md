@@ -8,6 +8,7 @@
   * [Ink.colorFromRGB](https://github.com/Rafostar/ink/wiki/Ink-Functions#inkcolorfromrgb)
   * [Ink.colorFromHex](https://github.com/Rafostar/ink/wiki/Ink-Functions#inkcolorfromhex)
   * [Ink.colorFromText](https://github.com/Rafostar/ink/wiki/Ink-Functions#inkcolorfromtext)
+  * [Ink.fontFromText](https://github.com/Rafostar/ink/wiki/Ink-Functions#inkfontfromtext)
 * [[Ink Constants]]
   * [Ink.Font](https://github.com/Rafostar/ink/wiki/Ink-Constants#inkfont)
   * [Ink.Color](https://github.com/Rafostar/ink/wiki/Ink-Constants#inkcolor)
