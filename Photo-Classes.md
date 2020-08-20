@@ -15,5 +15,5 @@ scanner.scan(filePath)       // Reads local image file and returns its colors in
 scanner.parsePixbuf(pixbuf)  // Same as scan, but uses Gdk.Pixbuf as input.
 ```
 Scanned images (colors arrays) can be:
-* printed with [Ink.Printer](https://github.com/Rafostar/gjs-ink/wiki/Ink-Classes#inkprinter)
+* printed with [Ink.Printer](https://github.com/Rafostar/ink/wiki/Ink-Classes#inkprinter)
 * painted with `printer.getPainted()` and then printed using standard `print()` function
