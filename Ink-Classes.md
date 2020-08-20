@@ -3,9 +3,9 @@
 let printer = new Ink.Printer(options)
 ```
 `options` - an object containing configuration properties:
-*  `font` - font to use for printed text ([Ink.Font](https://github.com/Rafostar/gjs-ink/wiki/Constants#inkfont) - single or array)
-*  `color` - color to use for printed text ([Ink.Color](https://github.com/Rafostar/gjs-ink/wiki/Constants#inkcolor))
-*  `background` - color to use for background of printed text ([Ink.Color](https://github.com/Rafostar/gjs-ink/wiki/Constants#inkcolor))
+*  `font` - font to use for printed text ([Ink.Font](https://github.com/Rafostar/ink/wiki/Constants#inkfont) - single or array)
+*  `color` - color to use for printed text ([Ink.Color](https://github.com/Rafostar/ink/wiki/Constants#inkcolor))
+*  `background` - color to use for background of printed text ([Ink.Color](https://github.com/Rafostar/ink/wiki/Constants#inkcolor))
 
 All of the above properties can be changed at runtime.
 
