@@ -9,7 +9,7 @@ Meant for use as a value for `printer.color` or `printer.background` property.
 #### 256 Color Palette Preview
 Use values from this palette preview to get a corresponding colors with above function.
 <p align="center">
-<img src="https://raw.githubusercontent.com/Rafostar/gjs-ink/media/images/palette256.png">
+<img src="https://raw.githubusercontent.com/Rafostar/ink/media/images/palette256.png">
 </p>
 
 ### Ink.colorFromRGB
